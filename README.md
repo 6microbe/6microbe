@@ -1,11 +1,11 @@
-### Salut, moi c'est Adam (Microbe)
+### yo, moi c'est Microbe
 
-Student at 42 Paris. I write C, work on Linux, and build web projects.
+42 Paris. I write C, break things on Linux, sometimes make websites.
 
-Étudiant à 42 Paris : du C, du Linux et du web.
+Étudiant à 42 Paris. Surtout des segfaults, un peu de web.
 
-**Now:** push_swap
+**rn:** push_swap
 
-**Stack:** C · Shell · Git · Linux · HTML · CSS · JS
+**stack:** C · Shell · Git · Linux · HTML · CSS · JS
 
 📫 6microbe@proton.me
